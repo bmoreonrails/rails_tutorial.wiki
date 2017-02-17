@@ -1,1 +1,1 @@
-Welcome to the rails_tutorial wiki!
+[Troubleshooting](https://github.com/bmoreonrails/rails_tutorial/wiki/Troubleshoting)
